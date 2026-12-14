@@ -15,7 +15,7 @@ from pathlib import Path
 from .util import ecrire_json, info, lire_json
 
 PAGE = r"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Relecture — __TITRE__</title><style>
+<title>Review — __TITRE__</title><style>
 :root{--f:#111114;--c:#1b1b20;--b:#2a2a31;--t:#ececf1;--g:#9a9aa6;--a:#ff7a45}
 *{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--t);font:15px/1.45 -apple-system,system-ui,sans-serif}
 .app{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:28px;max-width:1200px;margin:24px auto;padding:0 20px}
