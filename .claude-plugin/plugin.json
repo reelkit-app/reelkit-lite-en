@@ -1,0 +1,8 @@
+{
+  "name": "reelkit-lite-en",
+  "version": "1.0.0",
+  "description": "ReelKit Lite: edit your vertical reels in English or French with Claude (silence removal, animated subtitles, 10 effects, 2 themes, quality check). Free version of ReelKit.",
+  "author": {"name": "Frida Esala"},
+  "license": "Free — see LICENSE",
+  "keywords": ["reels", "tiktok", "shorts", "subtitles", "editing", "video"]
+}

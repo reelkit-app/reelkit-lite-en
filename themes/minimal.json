@@ -1,0 +1,11 @@
+{
+  "description": "Clean and elegant: small white subtitles, words appear one by one, no heavy effects. Coaching / luxury style.",
+  "sous_titres": {"police": "Poppins Bold", "taille": 80, "majuscules": false, "couleur_active": "#FFFFFF",
+                  "couleur_mot_cle": "#E8C77A", "epaisseur_contour": 0, "ombre": 3, "couleur_ombre": "#000000",
+                  "flou": 2, "animation": "apparition", "mots_par_bloc": 5, "caracteres_max": 30, "position_y": 0.74},
+  "graphiques": {"police_titre": "Poppins Black", "police_corps": "Poppins Bold", "accent": "#E8C77A",
+                 "texte_sur_accent": "#111111", "majuscules_titres": false},
+  "montage": {"zoom_coupes": 1.0, "transition_coupes": "aucune"},
+  "etalonnage": {"contraste": 1.03, "saturation": 0.92, "chaleur": 0.04, "vignette": 0.15},
+  "sons": {"activer": false}
+}

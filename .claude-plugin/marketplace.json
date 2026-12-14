@@ -1,0 +1,7 @@
+{
+  "name": "reelkit-app-en",
+  "owner": {"name": "Frida Esala"},
+  "plugins": [
+    {"name": "reelkit-lite-en", "source": "./", "description": "ReelKit Lite: the free version of the reel editor for Claude (English).", "version": "1.0.0"}
+  ]
+}

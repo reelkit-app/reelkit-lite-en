@@ -1,0 +1,9 @@
+{
+  "description": "Big all-caps Anton subtitles, active word pops in yellow, punch-in on every cut. Business / motivation style.",
+  "sous_titres": {"police": "Anton", "taille": 104, "majuscules": true, "couleur_active": "#FFD43B",
+                  "couleur_mot_cle": "#FF4D4D", "epaisseur_contour": 7, "ombre": 4, "animation": "pop",
+                  "mots_par_bloc": 2, "caracteres_max": 16, "echelle_active": 1.08},
+  "graphiques": {"police_titre": "Anton", "accent": "#FFD43B"},
+  "montage": {"zoom_coupes": 1.14, "transition_coupes": "flash", "toutes_les_n_coupes": 4},
+  "etalonnage": {"contraste": 1.08, "saturation": 1.12, "vignette": 0.25}
+}

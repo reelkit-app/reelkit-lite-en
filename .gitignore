@@ -1,0 +1,6 @@
+.cache/
+__pycache__/
+*.pyc
+projets/
+echantillons/
+.DS_Store
