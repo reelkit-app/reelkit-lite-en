@@ -53,11 +53,16 @@ Requirements: Mac or Linux, Python 3.10 or newer, about 1 GB of disk space.
 | Editing, subtitles, quality check | ✓ | ✓ |
 | Effects | 10 | **133** |
 | Themes | 2 | **13** (including gold luxury, neon, editorial, magazine…) |
+| Ready-made examples | 13 | **217** |
 | Faceless animations | — | **31 visual worlds** |
 | Copy the style of a reference reel | — | ✓ |
 | Before / after video | — | ✓ |
 | Content coach, repurposing, scheduled posting | — | ✓ |
 | New effects every month | — | ✓ |
+
+| <img src="exemples/complet/effet_studio.gif" width="150"><br>Spotlight studio | <img src="exemples/complet/effet_pop_art.gif" width="150"><br>Pop art with your face | <img src="exemples/complet/effet_appel.gif" width="150"><br>Glass phone |
+|:---:|:---:|:---:|
+| <img src="exemples/complet/effet_montage_rapide.gif" width="150"><br>Fast edit | <img src="exemples/complet/effet_logiciel.gif" width="150"><br>Editing software | <img src="exemples/complet/anim_neon.gif" width="150"><br>Faceless animation |
 
 Among the full ReelKit effects: spotlight studio, pop art with your face, glass phone with a call, app windows that fill up, profile card and stamped invoice, zoom-out with speed lines, flying letters, editing software behind you, 3D “motion” page…
 
