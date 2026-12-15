@@ -66,7 +66,7 @@ Requirements: Mac or Linux, Python 3.10 or newer, about 1 GB of disk space.
 
 Among the full ReelKit effects: spotlight studio, pop art with your face, glass phone with a call, app windows that fill up, profile card and stamped invoice, zoom-out with speed lines, flying letters, editing software behind you, 3D “motion” page…
 
-👉 **To get the full ReelKit, message me on Instagram: [Lady_Prompt · @lady_prompt_ia](https://ig.me/m/lady_prompt_ia)** (message “REELKIT”).
+👉 **To get the full ReelKit, message me on Instagram: [Esther_AI · @esther_tech_ai](https://ig.me/m/esther_tech_ai)** (message “REELKIT”).
 
 ## Licence
 
